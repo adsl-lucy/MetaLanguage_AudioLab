@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AudioMainWgtClass</class>
+ <widget class="QWidget" name="AudioMainWgtClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1341</width>
+    <height>840</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AudioMainWgt</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tab_AudiofileOpen">
+      <attribute name="title">
+       <string>文件导入</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="VLayout_AudioFileOpenTab"/>
+     </widget>
+     <widget class="QWidget" name="tab_STFT">
+      <attribute name="title">
+       <string>STFT</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="VLayout_STFT"/>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>

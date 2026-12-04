@@ -1,0 +1,25 @@
+# Visual Studio and Qt build outputs
+.vs/
+**/x64/
+**/Debug/
+**/Release/
+*.vcxproj.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.log
+*.tlog
+
+# Local audio test files
+*.wav
+*.mp3
+*.flac
+*.aac
